@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Aplikasi P2F</title>
+  <style>
+    body { font-family: 'Times New Roman', Times, serif, sans-serif; margin: 20px; }
+    nav { margin-bottom: 20px; }
+    nav a { margin: 0 10px; text-decoration: none; color: rgb(0, 255, 195); }
+    section { display: none; }
+    section.active { display: block; }
+ </style>
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(pageId).classList.add("active");
+    }
+  </script>
+</head>
+<body>
+  <h1>Aplikasi Edukasi Pirolisis</h1>
+
+  <nav>
+    <a href="#" onclick="showPage('berita')">Berita</a>
+    <a href="#" onclick="showPage('materi')">Materi</a>
+    <a href="#" onclick="showPage('video')">Video</a>
+  </nav>
+
+  <section id="berita" class="active">
+    <h2>Berita Sampah Plastik</h2>
+    <p>Artikel terbaru tentang sampah plastik dari Google News.</p>
+    <a href="https://lestari.kompas.com/read/2025/10/02/111535086/mengapa-target-70-persen-pengurangan-sampah-plastik-2025-jauh-dari-harapan?page=all" target="_blank">Baca Selengkapnya</a>
+  </section>
+
+  <section id="materi">
+    <h2>Materi Pirolisis</h2>
+    <p>
+      1. Alat dan Bahan: <br>
+         1. Plastik sejenis <br>
+         2. Tabung reaktor <br>
+         3. Kompor <br>
+         4. Tabung gas <br>
+         5. Selang air benang falcon <br>
+         6. Selang uap <br>
+         7. Wadah berisi es batu <br>
+         8. Wadah penampung bahan bakar. <br>
+
+      2. Proses Pembuatan:<br>
+         1. Pertama siapkan alat dan bahan <br>
+         2. Siapkan sampah plastik yang satu jenis, lalu bersihkan dan potong-potong plastik tersebut supaya tidak terlalu besar saat dimasukkan ke tabung reaktor.<br>
+         3. Setelah itu, masukan plastik ke dalam tabung reaktor. <br>
+         4. Susun alat-alat dengan memasang gas pada kompor, menyimpan tabung reaktor diatas kompor, pasang selang air pada lupang uap ditabung reaktor, pasang selang uap pada selang air agar menyambung, simpan sambungan selang di wadah berisi es batu agar terrendam es batu, dan terakhir ujung selang uap dimasukan ke dalam wadah untuk hasil pirolisis. <br>
+         5. Setelah semua alat terpasang sesuai, nyalakan kompor. Panaskan dengan suhu tinggi kompor. Proses ini menyebabkan material terurai secara kimia. <br>
+         6. Kemudian tunggu sampai terlihat uap plastik mengalir lewat selang sampai ke tahap terakhir yaitu uap keluar dari selang menjadi energi yaitu bahan bakar.Kumpulkan sampah plastik kering.<br>
+         7. Minyak hasil pirolisis bisa dipakai sebagai bahan bakar alternatif.
+    </p>
+  </section>
+
+  <section id="video">
+    <h2>Video Pirolisis</h2>
+    <iframe width="560" height="315" 
+      src="youtube" 
+      frameborder="0" allowfullscreen>
+    </iframe>
+  </section>
+</body>
+</html>
